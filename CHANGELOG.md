@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-13 — Private read-only diagnostic preparation
+- Staged original memory collector/rule candidate, schema, 35 fixtures and test harness privately.
+- Independent Python oracle: 35/35 expectations; JSON Schema: 35/35 expected record-level dispositions; private ZIP CRC and Drive checksum verified.
+- No PowerShell or Windows runtime tests, executable source import, public release or hosted CI.
+
 ## 2026-12-13 — KB-000/001 audit advance
 - Reconciled governing documents and canonical baseline.
 - Verified archive; indexed 2,294 source lines, 109 function declarations, 13 named scriptblocks, 87 click registrations and 135 candidate command tokens.
