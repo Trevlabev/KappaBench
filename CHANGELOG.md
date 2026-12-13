@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-13 — KB-000/001 audit advance
+- Reconciled governing documents and canonical baseline.
+- Verified archive; indexed 2,294 source lines, 109 function declarations, 13 named scriptblocks, 87 click registrations and 135 candidate command tokens.
+- Located historical later-version references, not source bytes.
+- Recorded concrete safety defects and dispositions; prepared evidence/action contract design.
+- Withheld executable import pending rights and safety review. Zero hosted CI jobs; no Windows tests or release.
+
 ## 2026-12-13 — Initialization
 - Created canonical repository baseline and KB-01–KB-12 governance.
 - Recovered and statically inspected v1.9.0 archive; identified privilege, error handling, privacy, action safety and architecture risks.

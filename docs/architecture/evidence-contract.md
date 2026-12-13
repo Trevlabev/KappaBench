@@ -1,0 +1,10 @@
+# Evidence and finding contract — initial design (KB-003/005 preparation)
+Not runtime implementation. Do not import legacy executable source before KB-002 clearance.
+
+Evidence records use stable probe IDs, UTC collection timestamp, status, typed value and unit, and source identity. A successful observation may contain numeric zero; a failed, denied, unsupported, cancelled or unavailable observation carries no numeric value. Never coerce absent values into zero. Report identifiers must not be serial numbers or hostnames. Redacted export uses explicit allowlisted fields, not regex alone. No raw exception strings in default export.
+
+A rule evaluates only successful, fresh, applicable observations for its declared requirements. If an observation is unavailable, contradictory, stale or incomplete, the rule produces Unknown with explanation and next observation. Good requires affirmative evidence. Raw quantities use bytes or KiB with explicit conversion; displayed GiB uses 2^30 bytes. Confidence is rationale, not a fabricated percentage.
+
+Candidate first vertical slice: installed DIMM capacity versus Windows-visible physical memory. Collect only capacity fields; no module serials or machine identifiers. Treat missing/empty DIMM inventory, invalid units, nonpositive values or visible > installed as Unknown (possible measurement inconsistency). Match requires both positive, validated values from one audit. Retain legacy review thresholds as provisional policy: installed >=4 GiB, review when gap >=2 GiB or visible share <90%; critical when gap >=4 GiB or visible share <75%. Do not infer physical failure. Smaller configurations require separate policy. Boundary and tolerance rules are development candidates, not universal hardware standards. No mutation in this slice.
+
+Test contract: missing, denied, unsupported, stale, contradictory, zero and negative inputs, exact threshold, one byte below threshold, and successful observations. Verify Windows adapter separately from pure rule. Use synthetic evidence only. Until Windows validation, no release claim.
