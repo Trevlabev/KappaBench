@@ -1,0 +1,10 @@
+# KB-004 preparation — UI overhaul 0.1-P
+2026-12-13 | private design candidate; not integrated or released.
+
+Legacy WPF inspection confirmed twelve top-level tabs. New navigation: Understand (Overview, Hardware, Performance); Investigate (Stability, Windows health, Storage, Software & startup, Devices & laptop); Improve (Action center, Recovery); Workspace (Reports, Activity). All twelve legacy tab categories have a destination; specific command/feature parity remains unverified. Evidence details, explicit missing states, action authorization previews and separate activity history guide the interaction model. Graphite/emerald/ivory palette and provisional brand mark are not final branding approval.
+
+Private nine-file archive includes standalone HTML review prototype, three actual browser screenshots, local browser test script, preliminary native WPF XAML and PowerShell shell, navigation JSON and README. 498186 bytes; SHA-256 0dd489878d0b5dbea27e5b6957943762be3d87c9146a0e833ee1e8da6e2c7519; ZIP CRC passed; private Drive metadata matches. No machine data or executable application distribution. Browser artifact is not a competing runtime; native WPF remains provisional.
+
+Local Chromium checks passed: 12 routes, 11 capability filter/no-match and detail dialog paths, example/empty state, memory detail, audit preview, disabled action execution, overview horizontal overflow at 1440x960, 1024x768 and 390x844, zero observed page errors. File URL loading was blocked by session browser policy; tested identical HTML via set_content. Native XML parsed, explicit FindName references resolved, 12 JSON routes. No PowerShell parser, Windows/WPF runtime, DPI or assistive technology qualification. Native shell has navigation and static empty capability lists only; it is not visually or functionally equivalent to the HTML preview yet. No live diagnostics, cancellation, exports or changes implemented.
+
+KB-004 preparation does not satisfy its prerequisites. Preserve KB-000/001/002 publication gates and KB-003 memory candidate; integrate validated observations only after review. Zero hosted CI jobs. No executable source imported to public Git. No release.

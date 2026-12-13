@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-13 — KB-004 private UI preparation
+- Redesigned navigation and evidence/action separation; created interactive browser design preview and preliminary native WPF shell.
+- Local browser interaction checks passed; native XML structure checked, runtime untested.
+- Privately archived nine-file candidate with verified integrity. No public executable import, release or hosted CI.
+
 ## 2026-12-13 — Private read-only diagnostic preparation
 - Staged original memory collector/rule candidate, schema, 35 fixtures and test harness privately.
 - Independent Python oracle: 35/35 expectations; JSON Schema: 35/35 expected record-level dispositions; private ZIP CRC and Drive checksum verified.
