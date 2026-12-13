@@ -1,0 +1,19 @@
+# Local diagnostics and secrets
+*.dmp
+*.mdmp
+*.etl
+*.evtx
+*.log
+*.csv
+.env
+.env.*
+*.pfx
+*.key
+reports/
+Backups/
+local-data/
+private/
+*.zip
+bin/
+obj/
+dist/

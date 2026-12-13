@@ -1,0 +1,3 @@
+# KappaBench development contract
+
+Read docs/governance/INDEX.md and KB-01 through KB-12, PROJECT-STATE.md and BACKLOG.md before changes. These are the initial operating baseline. Preserve legacy source and scope; do not publish unaudited code or private data. Canonical main only. Local-first, least privilege, explicit mutation authorization, evidence-backed findings and safe rollback. Apply Compute Conservation Directive until 2027-01-01 unless superseded. Never bypass qualification, create branches, change visibility/infrastructure/billing, or use paid inference without authorization. Maintain state, backlog and changelog. Do not claim physical Windows validation unless observed. Pause release, not dependency-ready safe work, on unavailable evidence.

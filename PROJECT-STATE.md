@@ -1,0 +1,3 @@
+# Project state — 2026-12-13
+
+Product: KappaBench; GreenKappa Labs Coding & Tools. Target 2.0; development only. Canonical main initialized. Original v1.9.0 archive recovered and privately archived, CRC passed, SHA-256 3d86ca249e3b6c50cf0ae2f5fd1e0ad5c80ebbacdf41df6ca989fe51ffb51ea8. Preliminary source inspection completed; full publication/safety review pending. Later versions unverified. No application source, qualified binary or deployment in this repository. No hosted CI invoked in this increment. Windows runtime unavailable in current Linux inspection environment. Next: KB-001 full command/function matrix and source publication review, then KB-002 import if cleared.
