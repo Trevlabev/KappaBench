@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-14 — KB-001-C legacy preservation mapping
+- Mapped 122 declaration/block entries and 94 event registrations against unchanged 0.12-P source; recorded provisional semantic differences and remaining scope.
+- Reverified both archives and reran 26 Python methods; archived checksum-verified private matrix R1.
+- No new candidate, native execution, public executable import, hosted jobs or milestone closure.
+
 ## 2026-12-14 — Private qualification candidate 0.12-P
 - Hardened report projection for malformed inputs, explicit null performance and required fields; preserved eight non-reporting modules.
 - Added 25 synthetic projection cases, exact-member manifest checks and engine-gated preflight with optional XAML and legacy AST summary. Local 491 reference expectations and 26 Python methods passed.

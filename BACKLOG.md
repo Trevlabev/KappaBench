@@ -2,7 +2,7 @@
 | ID | Status | Exit criterion |
 |---|---|---|
 | KB-000 | Partial | v1.9.0 verified; v1.9.1/1.9.2 references recovered, bytes unavailable; exhaust available recovery |
-| KB-001 | In progress | Static census and targeted execution-boundary review recorded; exact-source aggregate AST count prepared; finish AST/dynamic command, privilege, data-flow and publication review |
+| KB-001 | In progress | Static census, execution boundaries and 122 declaration/block + 94 handler dispositions recorded; exact-source aggregate AST count prepared; finish AST/dynamic command, privilege, data-flow and publication review |
 | KB-002 | Pending | Import reviewed source, document rights and establish baseline tests |
 | KB-003 | Pending | Private qualification candidate 0.12-P retains seven collector modules; 491/491 independent oracle expectations passed; complete prerequisite gates, verify PowerShell and Windows adapter, then integrate reviewed collector |
 | KB-004 | Pending | Private qualification candidate 0.12-P retains ten connected routes; 14/14 structural checks passed; optional XAML smoke prepared; complete prerequisite gates, Windows runtime, accessible navigation, progress/cancellation and remaining workspace integration |
