@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-13 — Private native capacity workspace expansion
+- Added read-only Windows system-volume capacity observation and KB-STO-001 provisional finding; integrated Storage and Overview with memory snapshot worker.
+- Passed 35 new storage and 50 retained memory reference expectations plus seven structural checks; prepared consolidated parser/fixture preflight.
+- Archived exact 0.4-P candidate privately with verified checksum; no PowerShell/Windows runtime, public executable import, milestone closure or hosted CI.
+
 ## 2026-12-13 — Private native memory workspace convergence
 - Combined original memory module and native instrument-inspired WPF shell in private candidate 0.3-P.
 - Added asynchronous collection, cancellation request/discard behavior, explicit empty/error states and validated snapshot display.
