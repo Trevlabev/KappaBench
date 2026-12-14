@@ -2,9 +2,9 @@
 | ID | Status | Exit criterion |
 |---|---|---|
 | KB-000 | Partial | v1.9.0 verified; v1.9.1/1.9.2 references recovered, bytes unavailable; exhaust available recovery |
-| KB-001 | In progress | Static census and priority dispositions recorded; finish AST/dynamic command, privilege, data-flow and publication review |
+| KB-001 | In progress | Static census and targeted execution-boundary review recorded; parser-only inventory utility prepared; finish AST/dynamic command, privilege, data-flow and publication review |
 | KB-002 | Pending | Import reviewed source, document rights and establish baseline tests |
-| KB-003 | Pending | Private memory slice prepared and independent oracle/schema checks passed; complete prerequisite gates, verify PowerShell and Windows adapter, then integrate reviewed collector |
+| KB-003 | Pending | Private memory slice 0.2-P hardened; 45/45 independent oracle outcomes and 10/10 new schema rejections passed; complete prerequisite gates, verify PowerShell and Windows adapter, then integrate reviewed collector |
 | KB-004 | Pending | Private 0.2-P instrument design candidate prepared (0.1-P rejected); complete prerequisite gates, native standard-user shell, evidence binding, accessible navigation and progress |
 | KB-005 | Pending | Deterministic evidence rules with unknown/error cases; evidence contract prepared |
 | KB-006 | Pending | Local history, comparisons, workload profiles |

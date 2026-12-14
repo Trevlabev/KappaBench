@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-13 — KB-001-B execution boundary review / private memory hardening
+- Reverified archive and scanned all 14 text/source entries for narrow credential/path patterns; no clearance inferred.
+- Reviewed targeted external commands, COM, dynamic invocation and unsafe mutation boundaries; recorded update revision and capture session identity gaps.
+- Hardened private memory candidate 0.2-P and added 10 malformed-input fixtures; 45/45 oracle expectations and 10/10 new schema rejections passed.
+- Archived verified private candidate and untested parser-only inventory utility. No PowerShell/Windows runtime, executable import, milestone closure or hosted CI.
+
 ## 2026-12-13 — KB-004 instrument design replacement
 - Retired the rejected 0.1-P visual direction; retained historical evidence.
 - Built private 0.2-P design preview with compact instrumentation, inspector and specialized workspaces; 29/29 local browser checks pass.

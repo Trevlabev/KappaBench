@@ -1,5 +1,5 @@
 # KB-003 preparation — private memory diagnostic candidate 0.1-P
-2026-12-13 | not integrated, qualified or released
+2026-12-13 | historical candidate; superseded privately by [0.2-P](KB-003-memory-0.2-P.md); not integrated, qualified or released
 
 Original PowerShell 5.1 module, two read-only CIM queries, pure memory-capacity finding, JSON observation schema, 35 synthetic fixtures, PowerShell test harness and independent Python oracle staged privately in the existing studio asset archive. ZIP contains seven files including the private source census; 13,755 bytes; SHA-256 0280a9fbd1525ae1398e7fc024960a88d67c0245eb375e95572a2fc483ce1bf3. Drive readback matches byte size and checksum; no sharing change. No binary or executable application distribution.
 
