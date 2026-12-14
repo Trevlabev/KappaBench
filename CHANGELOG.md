@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-14 — Private qualification candidate 0.12-P
+- Hardened report projection for malformed inputs, explicit null performance and required fields; preserved eight non-reporting modules.
+- Added 25 synthetic projection cases, exact-member manifest checks and engine-gated preflight with optional XAML and legacy AST summary. Local 491 reference expectations and 26 Python methods passed.
+- Archived verified private candidate. Local PowerShell unavailable; no Windows execution, hosted CI, public executable import or milestone closure.
+
 ## 2026-12-13 — Private native Reporting workspace
 - Added schema-versioned allowlisted capacity/performance JSON preview and explicit new-file save; preserved eight prior modules byte-for-byte.
 - Passed 54 new and 412 retained independent reference expectations, report schema checks and thirteen structural methods. Native parser/fixture preflight prepared, not executed.
