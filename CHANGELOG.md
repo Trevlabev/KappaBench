@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-13 — Private native Stability workspace
+- Added selected local event-log queries, capped UTC timeline and explicit per-source coverage statuses; preserved previous four diagnostic modules byte-for-byte.
+- Passed 38 new and 223 retained independent reference expectations plus nine structural methods. Native parser/fixture preflight prepared, not executed.
+- Archived verified private 0.7-P source; no public executable import, Windows runtime qualification, hosted CI or milestone closure.
+
 ## 2026-12-13 — Private native Windows health and device expansion
 - Added OS/build/boot age, device configuration-manager codes, driver inventory and tri-state selected restart markers; connected Windows Health and Devices & Laptop.
 - Passed 96 new and 127 retained independent reference expectations plus eight structural methods. Native parser/fixture preflight prepared, not executed.
