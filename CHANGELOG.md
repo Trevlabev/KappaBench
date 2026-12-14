@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-13 — Private native memory workspace convergence
+- Combined original memory module and native instrument-inspired WPF shell in private candidate 0.3-P.
+- Added asynchronous collection, cancellation request/discard behavior, explicit empty/error states and validated snapshot display.
+- Added five malformed record fixtures; 50/50 independent expectations and 7/7 structural checks passed. No PowerShell/WPF/CIM runtime validation.
+- Archived exact candidate with verified checksum; no public executable import, milestone closure or hosted CI.
+
 ## 2026-12-13 — KB-001-B execution boundary review / private memory hardening
 - Reverified archive and scanned all 14 text/source entries for narrow credential/path patterns; no clearance inferred.
 - Reviewed targeted external commands, COM, dynamic invocation and unsafe mutation boundaries; recorded update revision and capture session identity gaps.
