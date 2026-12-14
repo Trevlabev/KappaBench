@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-13 — Private native Windows health and device expansion
+- Added OS/build/boot age, device configuration-manager codes, driver inventory and tri-state selected restart markers; connected Windows Health and Devices & Laptop.
+- Passed 96 new and 127 retained independent reference expectations plus eight structural methods. Native parser/fixture preflight prepared, not executed.
+- Archived verified private 0.6-P source; no public executable import, Windows runtime qualification, hosted jobs or milestone closure.
+
 ## 2026-12-13 — Private native hardware inventory expansion
 - Added allowlisted read-only CPU, graphics adapter and baseboard inventory to the existing Overview/Hardware workflow; retained memory and storage.
 - Passed 42 new inventory and 85 retained reference expectations, plus seven structural methods. Native preflight prepared, not executed.
