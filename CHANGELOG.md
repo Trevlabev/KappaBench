@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-13 — Private native hardware inventory expansion
+- Added allowlisted read-only CPU, graphics adapter and baseboard inventory to the existing Overview/Hardware workflow; retained memory and storage.
+- Passed 42 new inventory and 85 retained reference expectations, plus seven structural methods. Native preflight prepared, not executed.
+- Archived exact 0.5-P candidate privately with verified checksum. No public executable import, Windows qualification, hosted jobs or milestone closure.
+
 ## 2026-12-13 — Private native capacity workspace expansion
 - Added read-only Windows system-volume capacity observation and KB-STO-001 provisional finding; integrated Storage and Overview with memory snapshot worker.
 - Passed 35 new storage and 50 retained memory reference expectations plus seven structural checks; prepared consolidated parser/fixture preflight.
