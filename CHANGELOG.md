@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-14 — Private Memory Path 0.13-P
+- Added anonymous memory-device capacity/configured rates, commit charge/limit/headroom and active pagefile usage; no configuration writes or boot/firmware commands.
+- Passed 40 new and 491 retained independent reference expectations; 28 Python methods, 15 structural checks and exact manifest verified. Updated report version metadata only.
+- Archived checksum-verified private candidate. No native runtime qualification, hosted CI, public executable import or milestone closure.
+
 ## 2026-12-14 — KB-001-C legacy preservation mapping
 - Mapped 122 declaration/block entries and 94 event registrations against unchanged 0.12-P source; recorded provisional semantic differences and remaining scope.
 - Reverified both archives and reran 26 Python methods; archived checksum-verified private matrix R1.
