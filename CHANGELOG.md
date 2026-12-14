@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-13 — Private native Software & Startup workspace
+- Added read-only registered software metadata and Run entry names with per-source coverage; preserved six prior diagnostic modules byte-for-byte.
+- Passed 50 new and 298 retained independent reference expectations plus eleven structural methods. Native parser/fixture preflight prepared, not executed.
+- Archived verified private 0.9-P source; no public executable import, Windows runtime qualification, hosted CI or milestone closure.
+
 ## 2026-12-13 — Private native Performance workspace
 - Added separate finite CPU and available-memory capture worker, elapsed-time plots with missing-value gaps and UTC sample log; preserved five prior diagnostic modules byte-for-byte.
 - Passed 37 new and 261 retained independent reference expectations plus ten structural methods. Native parser/fixture preflight prepared, not executed.
