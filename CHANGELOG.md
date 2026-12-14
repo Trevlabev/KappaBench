@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-13 — Private native Reporting workspace
+- Added schema-versioned allowlisted capacity/performance JSON preview and explicit new-file save; preserved eight prior modules byte-for-byte.
+- Passed 54 new and 412 retained independent reference expectations, report schema checks and thirteen structural methods. Native parser/fixture preflight prepared, not executed.
+- Archived verified private 0.11-P source; no public executable import, Windows runtime qualification, hosted CI or milestone closure.
+
 ## 2026-12-13 — Private native Activity workspace
 - Added bounded session-only collection receipts, lifecycle transitions and stop-failure tracking; preserved seven previous diagnostic modules byte-for-byte.
 - Isolated snapshot reset from performance capture; corrected stale CPU telemetry copy.
