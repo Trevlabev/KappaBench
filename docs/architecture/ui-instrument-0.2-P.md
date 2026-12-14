@@ -1,0 +1,10 @@
+# KB-004 preparation — Instrument Workspace 0.2-P
+2026-12-13 | private design-review candidate; not integrated or released.
+
+Founder rejected the 0.1-P visual direction. It is superseded as a design candidate; retain its archive, evidence and historical record. Replacement uses neutral graphite, compact instrument strips, synchronized percentage plots, monospaced numeric values, restrained severity and series colors, grouped navigation, integrated evidence inspector, and domain-specific layouts. Four workspace groups, twelve indexed destinations; retain legacy capability coverage requirements. No final visual/brand acceptance inferred.
+
+Archive: KappaBench_Instrument_Workspace_0.2-P_DESIGN_ONLY.zip; 553834 bytes; SHA-256 b5a4f445802b9ceff51f3c7f832b3492825c94865d43c377bc2e03eb51909717. Eight files including HTML, four screenshots, browser tests, results and README. CRC passes; private Drive metadata size and SHA-256 match. No machine data.
+
+Local Chromium via Playwright set_content: 29/29 checks pass, all 12 routes, four group controls, inspector selection and cross-navigation, plot window, sample toggle and missing evidence, action disabled, modal, overview horizontal fit at 1440/1024/390 px, mobile route selector, no page errors or observed network requests. Not full accessibility/visual compatibility qualification. All data synthetic; severity uses a provisional example, not actual rule execution. Hardware, stability, storage and action center have distinct layouts; other secondary views remain status stubs. No native WPF implementation of 0.2-P, real telemetry, live audits, cancellation, exports or mutation. No Windows runtime validation. Browser artifact is design review only, not a new runtime direction.
+
+Next dependency-ready work: finish source audit and publication review KB-000/001/002; integrate reviewed collector KB-003; then translate selected instrument layout to native WPF with evidence binding and runtime/UX validation. No milestone closure, public executable import, new branch, hosted CI or release.

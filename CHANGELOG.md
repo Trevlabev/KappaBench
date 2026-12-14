@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-13 — KB-004 instrument design replacement
+- Retired the rejected 0.1-P visual direction; retained historical evidence.
+- Built private 0.2-P design preview with compact instrumentation, inspector and specialized workspaces; 29/29 local browser checks pass.
+- Archived verified design-only package. Native WPF integration and Windows qualification pending. No hosted CI or public application distribution.
+
 ## 2026-12-13 — KB-004 private UI preparation
 - Redesigned navigation and evidence/action separation; created interactive browser design preview and preliminary native WPF shell.
 - Local browser interaction checks passed; native XML structure checked, runtime untested.

@@ -1,5 +1,5 @@
 # KB-004 preparation — UI overhaul 0.1-P
-2026-12-13 | private design candidate; not integrated or released.
+2026-12-13 | historical private design candidate; rejected by founder and superseded by [Instrument Workspace 0.2-P](ui-instrument-0.2-P.md). Not integrated or released.
 
 Legacy WPF inspection confirmed twelve top-level tabs. New navigation: Understand (Overview, Hardware, Performance); Investigate (Stability, Windows health, Storage, Software & startup, Devices & laptop); Improve (Action center, Recovery); Workspace (Reports, Activity). All twelve legacy tab categories have a destination; specific command/feature parity remains unverified. Evidence details, explicit missing states, action authorization previews and separate activity history guide the interaction model. Graphite/emerald/ivory palette and provisional brand mark are not final branding approval.
 
