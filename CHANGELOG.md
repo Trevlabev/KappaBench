@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-16 — Private System Intelligence 0.14-P and Storage Intelligence 0.15-P intake
+- Verified four private archives, exact manifests, 216 legacy disposition rows and independent 32/32 and 51/51 unprivileged Linux Python tests.
+- Recorded latest private candidate, optional folder runtime, storage/recovery boundaries and native qualification requirements; no executable source import, OS changes or hosted CI.
+
 ## 2026-12-16 — KB-001-D data-flow review
 - Reverified legacy and candidate archives and reran 28 Python methods.
 - Reviewed 15 report, history, backup and evidence data-flow families; preserved publication and Windows qualification gates. Private evidence archived and checksum verified; no runtime changes or hosted jobs.
