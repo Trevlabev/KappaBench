@@ -2,7 +2,7 @@
 | ID | Status | Exit criterion |
 |---|---|---|
 | KB-000 | Partial | v1.9.0 verified; v1.9.1/1.9.2 references recovered, bytes unavailable; exhaust available recovery |
-| KB-001 | In progress | Static census, execution boundaries and 122 declaration/block + 94 handler dispositions recorded; exact-source aggregate AST count prepared; finish AST/dynamic command, privilege, data-flow and publication review |
+| KB-001 | In progress | Static census, execution boundaries and 122 declaration/block + 94 handler dispositions recorded; 15 data-flow families reviewed; exact-source aggregate AST count prepared; finish AST/dynamic command, privilege, data-flow and publication review |
 | KB-002 | Pending | Import reviewed source, document rights and establish baseline tests |
 | KB-003 | Pending | Private Memory Path 0.13-P adds read-only DIMM rate, commit and pagefile observations; 531/531 independent oracle expectations passed; complete prerequisite gates, verify PowerShell and Windows adapter, then integrate reviewed collector |
 | KB-004 | Pending | Private Memory Path 0.13-P retains ten connected routes; 15/15 structural checks passed; optional XAML smoke prepared; complete prerequisite gates, Windows runtime, accessible navigation, progress/cancellation and remaining workspace integration |

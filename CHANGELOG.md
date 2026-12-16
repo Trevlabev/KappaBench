@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-16 — KB-001-D data-flow review
+- Reverified legacy and candidate archives and reran 28 Python methods.
+- Reviewed 15 report, history, backup and evidence data-flow families; preserved publication and Windows qualification gates. Private evidence archived and checksum verified; no runtime changes or hosted jobs.
+
 ## 2026-12-14 — Private Memory Path 0.13-P
 - Added anonymous memory-device capacity/configured rates, commit charge/limit/headroom and active pagefile usage; no configuration writes or boot/firmware commands.
 - Passed 40 new and 491 retained independent reference expectations; 28 Python methods, 15 structural checks and exact manifest verified. Updated report version metadata only.
